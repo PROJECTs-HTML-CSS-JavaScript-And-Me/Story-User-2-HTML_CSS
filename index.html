@@ -1,0 +1,80 @@
+<!-- PORTAFOLIO WEB SOBRE MASCOTAS -->
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Página sobre mascotas en adopción y proyectos relacionados. Encuentra tu compañero ideal.">
+        <title> Adopta Mascotas </title> <!-- Título descriptivo -->
+        <link rel="stylesheet" href="./style.css">
+    </head>
+    <body>
+        <header class="header">
+            <div class="container"> <!-- Eliminado class="header-flex" innecesaria -->
+                <h1 class="title"> Juan Diego </h1>
+                <nav class="main-nav" role="navigation">
+                    <ul class="nav-list">
+                        <li> <a href="https://surl.li/bgnqzz" rel="noopener noreferrer"> Nuestra ubicación </a> </li>
+                        <li> <a href="https://www.bioparquelareserva.com" rel="noopener noreferrer"> Nuestros proyectos </a> </li>
+                        <li> <a href="https://runap.parquesnacionales.gov.co" rel="noopener noreferrer"> Nuestros convenios </a> </li>
+                        <li> <a href="./pets.html">Nuestras mascotas </a> </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <main role="main"> <!-- Semántica agregada -->
+            <section class="info" id="welcome">
+                <div class="container">
+                    <h2> ¡Encuentra tu compañero ideal! </h2>
+                    <p> Bienvenido a mi página sobre mascotas en adopción. <br> Busca tu mascota ideal y dale un hogar lleno de amor. </p>
+                </div>
+            </section>
+            <section class="projects" id="projects"> <!-- ID para navegación -->
+                <div class="container">
+                    <h2> Nuestros Proyectos </h2>
+                    <div class="projects-grid">
+                        <div class="project-card"> <!-- Contenedor para consistencia -->
+                            <div class="img-container"> <img src="./img/biopark.jpg" alt="Bioparque La Reserva" loading="lazy"> </div>
+                            <h3> Bioparque La Reserva </h3>
+                            <p> Conservación y educación ambiental en Cundinamarca. </p>
+                        </div>
+                        <div class="project-card">
+                            <div class="img-container"> <img src="./img/runap.jpg" alt="RUNAP Parques Nacionales" loading="lazy"> </div>
+                            <h3> Parques Nacionales - RUNAP </h3>
+                            <p> Registro único de áreas protegidas en Colombia. </p>
+                        </div>
+                        <div class="project-card">
+                            <div class="img-container"> <img src="./img/map.png" alt="Centro de adopción" loading="lazy"> </div>
+                            <h3> Centro de Adopción </h3>
+                            <p> Mapa y ubicación de nuestros centros de rescate animal. </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="contact" id="login">
+                <div class="container">
+                    <div class="login-card">
+                        <div class="avatar"> </div>
+                        <form action="#" method="post">
+                            <div class="input-box">
+                                <label for="email" class="sr-only"> Email </label>
+                                <span class="icon"> 📧 </span>
+                                <input type="email" id="email" placeholder="Email ID" required>
+                            </div>
+                            <div class="input-box">
+                                <label for="password" class="sr-only"> Contraseña </label>
+                                <span class="icon"> 🔒 </span>
+                                <input type="password" id="password" placeholder="Password" required>
+                            </div>
+                            <button type="submit" class="login-btn"> LOGIN </button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="card-footer" role="contentinfo">
+            <p> © 2026 Juan | Desarrollador en formación </p>
+            <p class="info-contact"> GitHub: <a href="https://github.com/juadmazo01707-wq" target="_blank" rel="noopener noreferrer"> juadmazo01707-wq </a> </p>
+        </footer>
+    </body>
+</html>
